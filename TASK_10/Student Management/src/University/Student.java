@@ -14,4 +14,11 @@ public class Student {
         this.enrollmentYear = enrollmentYear;
         this.gpa = gpa;
     }
+    public void displayStudentInfo(){
+        System.out.println("The student's ID badge is " + studentID);
+        System.out.println("Student's first name: " + firstName);
+        System.out.println("Student's last name: " + lastName);
+        System.out.println("Enrollment Year: " + enrollmentYear);
+        System.out.println("GPA: " + gpa);
+    }
 }
