@@ -3,9 +3,9 @@ package University;
 public class Student {
     public String studentID;
     private String firstName;
-    private String lastName;
+    String lastName;
     public int enrollmentYear;
-    private double gpa;
+    double gpa;
 
     public Student(String studentID, String firstName, String lastName, int enrollmentYear, double gpa) {
         this.studentID = studentID;
