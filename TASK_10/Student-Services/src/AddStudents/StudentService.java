@@ -1,8 +1,8 @@
 package AddStudents;
 
 public class StudentService {
-    private String currentSemester;
-    private int finishSemester;
+    public String currentSemester;
+    public int finishSemester;
 
     public StudentService(String currentSemester, int finishSemester) {
         this.currentSemester = currentSemester;
